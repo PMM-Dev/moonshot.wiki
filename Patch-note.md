@@ -3,7 +3,7 @@
 **List**
 - [Version 1.0.1 - Released in 20201130](#version-1.0.1)
 
-## Version 1.0.1 (Released 2020.11.30 20:00 KST)
+## Version 1.0.1
 
 ### System
 *Enhancement*
