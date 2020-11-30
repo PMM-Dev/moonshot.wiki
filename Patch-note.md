@@ -1,7 +1,7 @@
 # Patch note
 
 **List**
-- [Version 1.0.1 - Released in 20201130](#version-1.0.1)
+- [Version 1.0.1 - Released in 20201130](#version-101)
 
 ## Version 1.0.1
 
