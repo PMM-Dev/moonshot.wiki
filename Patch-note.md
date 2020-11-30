@@ -1,6 +1,9 @@
 # Patch note
 
-## Ver 1.0.1 (Released 2020.11.30 20:00 KST)
+**List**
+- [Version 1.0.1 - Released in 20201130](##Version-1.0.1)
+
+## Version 1.0.1 (Released 2020.11.30 20:00 KST)
 
 ### System
 *Enhancement*
