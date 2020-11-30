@@ -7,27 +7,27 @@
 
 ### System
 *Enhancement*
-- 전체 화면 / 창모드 변경
-- 해상도 변경
-- 볼륨 조절
-- 게임 바로 시작 단축키 추가
-- 인트로 스킵 단축키 추가
+- Full screen / Window mode (전체 화면 / 창모드 변경)
+- Resolution (해상도 변경)
+- Volume (볼륨 조절)
+- Restart hot key(R) (게임 바로 시작 단축키(R) 추가)
+- Intro skip hot key(Enter) (인트로 스킵 단축키 추가)
 
 ### Player  
 *Enhancement*
-- 최대 속도에 도달하기까지 시간 감소
-- 최소 속도에 도달하기까지 시간 감소
-- 벽 점프 반응성 향상
+- Reduced time to reach maximum speed (최대 속도에 도달하기까지 시간 감소)
+- Reduced time to reach minimum speed (최소 속도에 도달하기까지 시간 감소)
+- Increased wall jump responsiveness (벽 점프 반응성 향상)
 
 *Fix*
-- 벽을 뚫는 버그 수정
-- 죽음 모션이 반대로 출력되던 현상 수정
+- Fixed a bug through walls (벽을 뚫는 버그 수정)
+- Fixed a bug the death motion was output in reverse (죽음 모션이 반대로 출력되던 현상 수정)
 
 ### Map 
 *Fix*
-- 최초 사망 판정선이 등장하는 타이밍 수정
+- Corrected the timing of the first death line (최초 사망 판정선이 등장하는 타이밍 수정)
 
 ### Enemy
-*Fix*
-- 레이저 파괴 판정
-- 레이저 파티클
+*Update*
+- Now laser destroys when the hits the ground (이제 레이저가 땅에 맞았을 때 파괴됨)
+- Improve laser visibility (레이저의 가시성을 향상)
