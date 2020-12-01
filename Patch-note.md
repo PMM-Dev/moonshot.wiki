@@ -15,6 +15,7 @@
 ### Player  
 *Fix*
 - Fixed the issue that the slash distance becomes longer when slash is continuously performed (Slash를 연속으로 했을 때 Slash 거리가 길어지는 현상을 수정)
+- Fixed the issue that the reduced camera size did not return to the original (Slash를 연속으로 했을 때 줄어든 카메라 사이즈가 원래대로 돌아오지 않는 현상을 수정)
 
 ## Version 1.0.1
 
