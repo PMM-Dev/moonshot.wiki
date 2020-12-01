@@ -6,7 +6,7 @@
 ## Version 1.0.1
 
 ### System
-*Enhancement*
+*Update*
 - Full screen / Window mode (전체 화면 / 창모드 변경)
 - Resolution (해상도 변경)
 - Volume (볼륨 조절)
@@ -14,7 +14,7 @@
 - Intro skip hot key(Enter) (인트로 스킵 단축키 추가)
 
 ### Player  
-*Enhancement*
+*Update*
 - Reduced time to reach maximum speed (최대 속도에 도달하기까지 시간 감소)
 - Reduced time to reach minimum speed (최소 속도에 도달하기까지 시간 감소)
 - Increased wall jump responsiveness (벽 점프 반응성 향상)
