@@ -2,6 +2,19 @@
 
 **List**
 - [Version 1.0.1 - Released in 20201130](#version-101)
+- [Version 1.0.2 - Released in 20201201](#version-102)
+
+## Version 1.0.2
+
+### System
+*Update*
+- Improved game start button intuitiveness after intro (Intro 이후 게임 시작 버튼 직관성 향상)
+- CameraFX(Zoom, Shake) On/Off toggle added (CameraFX(Zoom, Shake) On/Off 토글 추가)
+- The cursor does not go out of the screen when playing in window mode (창모드로 플레이 시 화면 밖으로 커서 나가지 않음)
+
+### Player  
+*Fix*
+- Fixed the issue that the slash distance becomes longer when slash is continuously performed (Slash를 연속으로 했을 때 Slash 거리가 길어지는 현상을 수정)
 
 ## Version 1.0.1
 
