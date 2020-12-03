@@ -1,8 +1,16 @@
 # Patch note
 
 **List**
-- [Version 1.0.1 - Released in 20201130](#version-101)
+- [Version 1.0.3 - Released in 20201203](#version-103)
 - [Version 1.0.2 - Released in 20201201](#version-102)
+- [Version 1.0.1 - Released in 20201130](#version-101)
+
+## Version 1.0.3
+
+### Player  
+*Fix*
+- Fix slash detection when slash is continuously performed (Slash를 연속으로 했을 때 Slash 판정이 제대로 적용되지 않던 현상 수정)
+- Fix slash detection was not applied properly when the slash was used in the left and right direction (Slash를 좌우 방향으로 썼을 때 판정이 제대로 적용되지 않던 현상 수정)
 
 ## Version 1.0.2
 
